@@ -1,0 +1,28 @@
+.contact{
+width:90%;
+max-width:900px;
+margin:60px auto;
+text-align:center;
+}
+
+.contact h1{
+color:#8e44ad;
+margin-bottom:40px;
+}
+
+.contact-card{
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.contact-card h2{
+margin:20px 0 10px;
+color:#8e44ad;
+}
+
+.contact-card p{
+font-size:18px;
+line-height:2;
+}

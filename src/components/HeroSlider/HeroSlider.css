@@ -1,0 +1,108 @@
+.heroSwiper {
+  width: 100%;
+  height: 500px;
+  margin-top: 0;
+}
+
+.slide {
+  width: 100%;
+  height: 500px;
+
+  /* Makes the whole image fit inside the slider */
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* Background color for empty space */
+  background-color: #1b1b23;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.45);
+  padding: 40px 60px;
+  border-radius: 20px;
+  text-align: center;
+  color: #fff;
+  max-width: 700px;
+}
+
+.overlay h1 {
+  font-size: 52px;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.overlay p {
+  font-size: 22px;
+  margin-bottom: 25px;
+}
+
+.overlay button {
+  background: #a64dff;
+  color: #fff;
+  border: none;
+  padding: 14px 40px;
+  border-radius: 50px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.overlay button:hover {
+  background: #8a2be2;
+}
+
+.heroSwiper .swiper-pagination-bullet {
+  background: white;
+  opacity: 0.7;
+}
+
+.heroSwiper .swiper-pagination-bullet-active {
+  background: #a64dff;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .heroSwiper,
+  .slide {
+    height: 350px;
+  }
+
+  .overlay {
+    padding: 25px;
+    width: 90%;
+  }
+
+  .overlay h1 {
+    font-size: 32px;
+  }
+
+  .overlay p {
+    font-size: 16px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .heroSwiper,
+  .slide {
+    height: 250px;
+  }
+
+  .overlay h1 {
+    font-size: 24px;
+  }
+
+  .overlay p {
+    font-size: 14px;
+  }
+
+  .overlay button {
+    padding: 10px 25px;
+    font-size: 14px;
+  }
+}

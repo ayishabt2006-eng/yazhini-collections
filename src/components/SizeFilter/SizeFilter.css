@@ -1,0 +1,24 @@
+.sizes{
+display:flex;
+gap:15px;
+margin:20px 8%;
+flex-wrap:wrap;
+}
+
+.sizes button{
+
+padding:12px 22px;
+border:none;
+background:#8e44ad;
+color:white;
+border-radius:30px;
+cursor:pointer;
+transition:.3s;
+
+}
+
+.sizes button:hover{
+
+background:#6d2d87;
+
+}
