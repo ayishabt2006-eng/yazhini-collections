@@ -48,3 +48,10 @@ cursor:pointer;
     object-fit: cover;
   }
 }
+.success-message {
+  color: #28a745;
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 10px;
+  text-align: center;
+}

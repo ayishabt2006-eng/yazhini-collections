@@ -1,5 +1,6 @@
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, Pagination } from "swiper/modules";
+import { useNavigate } from "react-router-dom";
 
 import "swiper/css";
 import "swiper/css/pagination";
@@ -14,6 +15,8 @@ import hero4 from "../../assets/images/hero/hero4.jpg";
 const slides = [hero1, hero2, hero3, hero4];
 
 function HeroSlider() {
+  const navigate = useNavigate();
+
   return (
     <Swiper
       modules={[Autoplay, Pagination]}
@@ -25,15 +28,16 @@ function HeroSlider() {
       {slides.map((image, index) => (
         <SwiperSlide key={index}>
           <div className="slide">
-
-            <img src={image} alt="" className="heroImage" />
+            <img src={image} alt={`Slide ${index + 1}`} className="heroImage" />
 
             <div className="overlay">
               <h1>New Fashion Collection</h1>
               <p>Discover the latest styles only at Yazhini Collections</p>
-              <button>Shop Now</button>
-            </div>
 
+              <button onClick={() => navigate("/shop")}>
+                Shop Now
+              </button>
+            </div>
           </div>
         </SwiperSlide>
       ))}
